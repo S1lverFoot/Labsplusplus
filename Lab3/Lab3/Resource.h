@@ -9,3 +9,4 @@
 #define ID_OBJECTS_RECTANGLE    104
 #define ID_OBJECTS_ELLIPSE      105
 #define IDM_ABOUT               106
+#define IDB_SHAPES_TOOLBAR      201

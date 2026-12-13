@@ -156,6 +156,7 @@
     <ResourceCompile Include="Lab3.rc" />
   </ItemGroup>
   <ItemGroup>
+    <Image Include="..\..\..\..\..\Desktop\toolbar_shapes.bmp" />
     <Image Include="Lab3.ico" />
     <Image Include="small.ico" />
   </ItemGroup>
