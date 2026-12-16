@@ -1,0 +1,6 @@
+#pragma once
+
+#define IDD_MY_TABLE     2001
+#define IDC_LIST_OBJECTS 2002
+#define IDC_BTN_DELETE   2003
+#define IDC_BTN_CLOSE    2004

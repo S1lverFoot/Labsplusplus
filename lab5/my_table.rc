@@ -1,0 +1,22 @@
+#pragma code_page(65001)
+#include <winresrc.h>
+#include "my_table.rh"
+
+#ifndef LVS_REPORT
+#define LVS_REPORT        0x0001
+#define LVS_SINGLESEL     0x0004
+#define LVS_SHOWSELALWAYS 0x0008
+#endif
+
+IDD_MY_TABLE DIALOGEX 0, 0, 290, 210
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_VISIBLE
+CAPTION "Таблиця об'єктів"
+FONT 9, "Segoe UI", 400, 0, 0xCC
+BEGIN
+CONTROL         "", IDC_LIST_OBJECTS, "SysListView32",
+LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS |
+WS_BORDER | WS_VSCROLL | WS_TABSTOP,
+7, 7, 276, 172
+PUSHBUTTON      "Видалити", IDC_BTN_DELETE, 7, 186, 70, 16
+PUSHBUTTON      "Закрити", IDC_BTN_CLOSE, 213, 186, 70, 16
+END
