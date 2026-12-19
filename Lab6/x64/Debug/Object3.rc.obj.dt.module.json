@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Object3.rc.obj.dt.obj",
+            "outputs": [
+                "x64\\Debug\\Object3.rc.obj.dt.module.json",
+                "x64\\Debug\\Object3.rc.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
