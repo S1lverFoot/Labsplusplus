@@ -1,0 +1,10 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "Object3_res.h"
+
+STRINGTABLE
+BEGIN
+IDS_APP_TITLE   "Object3 — Графік y = f(x)"
+IDC_OBJECT3     "OBJECT3_PLOTTER_CLASS"
+END
+
